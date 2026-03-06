@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: <ECR>/chatapp-backend:latest
+        image: 800939196966.dkr.ecr.ap-south-1.amazonaws.com/chatapp-backend/chatapp-backend:latest
         ports:
         - containerPort: 5001
         env:
